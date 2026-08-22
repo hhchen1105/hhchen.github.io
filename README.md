@@ -52,7 +52,7 @@ Use this basic structure:
 
 ```markdown
 ---
-layout: default
+layout: post
 title: "New Post Title"
 date: 2026-06-24
 categories: [教育札記]
